@@ -1,0 +1,129 @@
+.list__products {
+  display: flex;
+  gap: 4px;
+  padding: 0px 32px;
+  background-color: var(--background-product);
+  padding-bottom: 60px;
+  padding-top: 60px;
+}
+
+.list__products-first-half,
+.list__products-left-half {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  gap: 2px;
+  flex: 1;
+}
+
+.list__products-first-half {
+}
+.list__products-middle {
+  flex: 1;
+}
+.list__products-left-half {
+}
+
+.product__card {
+  padding: 20px 20px 22px 20px;
+  display: flex;
+  flex-direction: column;
+  width: min-content;
+  text-align: start;
+  border-radius: 5px;
+  background-color: var(--white-color);
+}
+
+.product__card.today-offer {
+  padding: 35px 40px 40px;
+  border: 2px solid var(--red-color);
+}
+
+.product__card-heading {
+  text-transform: uppercase;
+  font-size: 1.6rem;
+  font-weight: 700;
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 11px;
+}
+
+.product__card > p {
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+.product__card-has-img {
+  width: fit-content;
+  position: relative;
+}
+.product__card-has-img.today-offer {
+  margin-top: 20px;
+}
+
+.product__card-img {
+  width: 191px;
+  height: 191px;
+  object-fit: contain;
+}
+.today-offer img {
+  width: 386px;
+  height: 386px;
+  object-fit: contain;
+}
+
+.product__rating,
+.product__price {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-bottom: 4px;
+}
+.product__rating {
+}
+.product__price {
+  color: var(--blue-color);
+  font-size: 1.8rem;
+  font-weight: 600;
+}
+
+.product__price-drop {
+  font-size: 1.4rem;
+  font-weight: 400;
+  text-decoration: line-through;
+  color: var(--gray-color);
+}
+
+.product__price-sale {
+  color: var(--red-color);
+}
+
+.product__price .product__info {
+}
+
+.product__countdown p {
+  font-weight: 500;
+  color: var(--secondary-text-color);
+  margin-bottom: 9px;
+}
+
+.product__progress {
+  height: 5px;
+  width: 100%;
+  background-image: linear-gradient(
+    90deg,
+    var(--red-color) 0 86%,
+    var(--left-color-progress) 86% 100%
+  );
+  margin-top: 20px;
+}
+
+.product__countdown-text {
+  font-size: 1.2rem;
+  font-weight: 500px;
+  display: flex;
+  gap: 2px;
+  margin-top: 4px;
+}
+
+.product__countdown-text p:nth-child(2) {
+  font-weight: 600;
+}

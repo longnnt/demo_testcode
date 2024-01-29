@@ -1,0 +1,124 @@
+.footer {
+  display: flex;
+  justify-content: space-between;
+  padding: 56px 32px 59px;
+  border: 1px solid var(--border-color);
+  border-right: unset;
+  border-left: unset;
+}
+
+.about__the-store h2,
+.infomation h2,
+.quick__link h2,
+.new__letter h2 {
+  text-transform: uppercase;
+  font-weight: 700;
+  margin-bottom: 22px;
+  color: var(--primary-text-color);
+}
+
+.about__the-store,
+.infomation,
+.quick__link,
+.new__letter {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  color: var(--secondary-text-color);
+}
+
+.infomation,
+.quick__link,
+.new__letter {
+  text-transform: capitalize;
+}
+
+.about__the-store-phone-number {
+  font-size: 3rem;
+  font-weight: 500;
+  color: var(--blue-color);
+  margin-bottom: 21px;
+  margin-top: 7px;
+}
+.infomation {
+}
+.infomation__text {
+  margin-bottom: 9px;
+}
+.quick__link {
+}
+.quick__link-text {
+  margin-bottom: 9px;
+}
+
+.active {
+  color: var(--primary-text-color);
+  text-decoration: underline;
+  font-weight: 500;
+}
+
+.new__letter {
+  width: 438px;
+  gap: unset;
+}
+
+.new__letter p {
+  text-align: start;
+  text-transform: none;
+}
+.new__letter-subcrible {
+  display: flex;
+  gap: 10px;
+  margin-top: 24px;
+  margin-bottom: 16px;
+  width: 100%;
+}
+.new__letter-subcrible-text {
+  outline: none;
+  border: none;
+  flex: 1;
+  padding: 16px 0 16px 20px;
+  border-radius: 50px;
+  border: 1px solid var(--border-color);
+}
+
+.new__letter-subcrible-text::placeholder {
+  font-size: 1.3rem;
+  font-weight: 500;
+  color: var(--gray-color);
+}
+.new__letter-subcrible-btn {
+  padding: 18px 36px;
+  text-transform: uppercase;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--white-color);
+  background-color: var(--blue-color);
+  border-radius: 30px;
+}
+
+.footer__info {
+  display: flex;
+  justify-content: space-between;
+  color: var(--secondary-text-color);
+  font-weight: 500;
+  padding: 42px 32px;
+}
+.footer__info-text {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+.footer__info-text p:nth-child(even) {
+  font-weight: 600;
+  color: var(--blue-color);
+}
+.footer__info-payment {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.footer__info-payment p {
+  margin-right: 15px;
+}

@@ -1,0 +1,157 @@
+.container__nav {
+  display: flex;
+  gap: 20px;
+  background: var(--background-product);
+  padding: 30px 32px 0;
+}
+
+.navbar {
+  flex: 1;
+  font-weight: 500;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--white-color);
+  border-radius: 5px;
+}
+
+.navbar .text__icon-arrow {
+  justify-content: space-between;
+  border-top: 0.5px solid var(--border-color);
+  border-bottom: 0.5px solid var(--border-color);
+  padding: 11px 23px 11px 9px;
+}
+
+.navbar .text__icon-arrow:first-child,
+.navbar .text__icon-arrow:last-child {
+  border-top: unset;
+  border-bottom: unset;
+}
+
+.slider {
+}
+.slider__container {
+  position: relative;
+}
+
+.slider__container img {
+  max-width: 100%;
+  height: auto;
+  width: 1120px;
+}
+.slider__content {
+  position: absolute;
+  text-align: start;
+  top: 16%;
+  left: 14%;
+}
+
+.slider__content p {
+  font-size: 1.2rem;
+  color: var(--yellow-color);
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+.slider__content div {
+  font-size: 3.6rem;
+  font-weight: 600;
+  color: var(--white-color);
+  margin-top: 19px;
+  width: 327px;
+  letter-spacing: -1.08px;
+}
+.slider__content div span {
+  color: var(--green-color);
+  font-size: 3.6rem;
+  text-transform: unset;
+}
+.slider__content-btn {
+  padding: 15px 44px;
+  border-radius: 30px;
+  color: var(--primary-text-color);
+  text-transform: uppercase;
+  font-weight: 700;
+  background: var(--white-color);
+  margin-top: 34px;
+}
+.slider__content-img {
+  object-fit: contain;
+  max-width: 100%;
+  width: 1120px;
+  height: 325px;
+}
+.slider__content-btn-slide {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+}
+.slider__container-ratio {
+}
+.btn-next {
+  right: 3%;
+}
+
+.btn-prev svg path {
+  /* fill: var(--white-color); */
+}
+
+.btn-prev {
+  left: 3%;
+  background-color: var(--background-prev-btn);
+}
+.slider__extra {
+  display: flex;
+  justify-content: space-between;
+}
+
+.slider__ratio div {
+  width: 6px;
+  height: 6px;
+  background: var(--background-prev-btn);
+  border-radius: 50%;
+}
+
+.slider__ratio div:nth-child(3) {
+  background-color: var(--white-color);
+}
+
+.slider__ratio {
+  display: flex;
+  gap: 5px;
+  position: absolute;
+  left: 48%;
+  bottom: 8%;
+}
+
+.extra__slider-item {
+  width: max-content;
+  text-align: start;
+  position: relative;
+}
+
+.extra__slider-item img {
+  display: block;
+  max-width: 370px;
+  width: 100%;
+}
+.extra__slider-item h2 {
+  font-size: 1.8rem;
+  font-weight: 600;
+  line-height: 2.3rem;
+  text-transform: capitalize;
+}
+.extra__slider-item p {
+  font-weight: 500;
+  margin-top: 26px;
+}
+.extra__slider-img {
+}
+
+.extra__slider-text {
+  position: absolute;
+  top: 22%;
+  left: 8%;
+}

@@ -1,0 +1,90 @@
+:root {
+  --text-color: red;
+  --primary-text-color: #212529;
+  --secondary-text-color: #515d66;
+  --red-color: #dc323c;
+  --blue-color: #2b38d1;
+  --yellow-color: #ffb800;
+  --gray-color: #8d979e;
+  --border-color: #e5e8ec;
+  --white-color: #fff;
+  --green-color: #008a00;
+  --background-product: #f1f5f6;
+  --left-color-progress: #f3f4f6;
+  --background-prev-btn: #5a5461;
+}
+
+.divider-14,
+.divider-19,
+.divider-15 {
+  width: 1px;
+  height: 14px;
+  position: absolute;
+  background-color: var(--border-color);
+  right: -20px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.divider-19 {
+  height: 19px;
+}
+
+.divider-15 {
+  height: 15px;
+  right: 0;
+}
+
+.badge-new,
+.badge-discount {
+  font-size: 1.2rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  width: max-content;
+  line-height: normal;
+  padding: 5px 14px;
+  border-radius: 2px;
+  color: var(--white-color);
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+
+.badge-new {
+  background-color: var(--green-color);
+}
+
+.badge-discount {
+  background-color: var(--red-color);
+}
+
+.capacity {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  font-size: 1.2rem;
+  line-height: 2rem;
+  font-weight: 500;
+}
+
+.left-instock,
+.left-instock svg path {
+  fill: var(--red-color);
+  color: var(--red-color);
+}
+
+.instock,
+.instock svg path {
+  fill: var(--green-color);
+  color: var(--green-color);
+}
+
+.instock p:nth-child(3) {
+  font-weight: 600;
+  color: var(--primary-text-color);
+}
+
+.instock p:last-child {
+  color: var(--primary-text-color);
+  font-weight: 500;
+}

@@ -1,0 +1,60 @@
+.text__icon-arrow {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  position: relative;
+}
+
+.gap-2 {
+  gap: 2px;
+}
+
+.gap-26 {
+  gap: 26px;
+}
+
+.icon__with-circle {
+  width: max-content;
+  position: relative;
+}
+
+.circle {
+  width: 18px;
+  height: 18px;
+  background-color: var(--red-color);
+  border-radius: 50%;
+  font-family: inherit;
+  font-size: 1rem;
+  color: var(--white-color);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  position: absolute;
+  top: -6px;
+  right: -8px;
+}
+.countdown {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.countdown__element {
+  font-weight: 600;
+  color: var(--white-color);
+  padding: 16px 9px;
+  background-color: var(--red-color);
+  border-radius: 3px;
+  width: 45px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.card__border {
+  padding: 4px;
+  border: 1px solid var(--border-color);
+  border-radius: 3px;
+}
