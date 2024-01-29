@@ -1,8 +1,7 @@
 import React from "react";
 import { Badge } from "../../common/components/Badge";
-import { IconRating } from "../../common/icons/IconRating";
-import { Capacity } from "../../common/components/Capacity";
 import { Countdown } from "../../common/components/Countdown";
+import { IconRating } from "../../common/icons/IconRating";
 
 export const TodayOffer = ({
   isNew = false,
